@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-05T09:08:56.521493+00:00",
-  "finishedAt": "2026-12-05T09:08:56.536630+00:00",
+  "startedAt": "2026-12-06T08:55:39.197262+00:00",
+  "finishedAt": "2026-12-06T08:55:39.223014+00:00",
   "status": "success",
-  "durationMs": 15,
+  "durationMs": 25,
   "summary": {
     "total": 72,
     "active": 72,
