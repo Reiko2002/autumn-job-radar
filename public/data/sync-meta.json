@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-24T07:28:28.447679+00:00",
-  "finishedAt": "2026-12-24T07:28:28.463802+00:00",
+  "startedAt": "2026-12-25T07:42:15.537513+00:00",
+  "finishedAt": "2026-12-25T07:42:15.561347+00:00",
   "status": "success",
-  "durationMs": 16,
+  "durationMs": 23,
   "summary": {
     "total": 72,
     "active": 72,
@@ -17,7 +17,7 @@
       "key": "manual-official-jobs",
       "status": "success",
       "fetched": 73,
-      "durationMs": 0,
+      "durationMs": 1,
       "error": null
     }
   ],
